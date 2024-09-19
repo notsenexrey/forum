@@ -1,2 +1,7 @@
-forums.*
-go.*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
